@@ -66,8 +66,8 @@ Wedding planning app where couples track tasks, guests and budget. Tasks and gue
 ## GitHub stats
 
 <p>
-  <img src="./assets/stats.svg" alt="Summary of Gabriel's GitHub activity" height="170">
-  <img src="./assets/top-langs.svg" alt="Most used languages in Gabriel's repositories" height="170">
+  <img src="./assets/stats.svg" alt="Summary of Gabriel's GitHub activity" width="400">
+  <img src="./assets/top-langs.svg" alt="Most used languages in Gabriel's repositories" width="400">
 </p>
 
 Based on public repositories. Most of my client work is private.

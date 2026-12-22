@@ -29,7 +29,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&show_icons=true&hide_rank=true&hide=stars&include_all_commits=true&${{ env.THEME }}
+          options: username=${{ github.repository_owner }}&custom_title=GitHub%20activity&show_icons=true&hide_rank=true&hide=stars,prs,issues,contribs&show=contributions,all_time_contribs&contribs_include_own_repos=true&include_all_commits=true&card_width=400&line_height=24&${{ env.THEME }}
           path: assets/stats.svg
           token: ${{ env.CARD_TOKEN }}
           core_version: "2.3.1"
@@ -39,7 +39,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&${{ env.THEME }}
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=4&card_width=400&custom_title=Most%20used%20languages&${{ env.THEME }}
           path: assets/top-langs.svg
           token: ${{ env.CARD_TOKEN }}
           core_version: "2.3.1"
